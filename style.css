@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'Luckiest Guy';
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/luckiest-guy-v25-latin.woff2') format('woff2');
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #2a2a2a;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+
+a { color: inherit; text-underline-offset: 3px; }
+a:hover { color: #ff552a; }
+a:focus-visible { outline: 3px solid #ff552a; outline-offset: 3px; }
+
+main { flex: 1; width: 100%; margin: 0 auto; padding: 40px 20px; }
+
+.abschied {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.abschied img { width: min(260px, 70vw); height: auto; margin-bottom: 40px; }
+.abschied h1 {
+  font: 400 clamp(38px, 9vw, 64px)/1.05 'Luckiest Guy', cursive;
+  color: #ff552a;
+  margin-bottom: 20px;
+}
+.abschied p + p { margin-top: 16px; }
+
+.recht { max-width: 640px; }
+.recht .logo img { height: 64px; width: auto; display: block; margin-bottom: 32px; }
+.recht h1 { font-size: 28px; line-height: 1.25; color: #ff552a; }
+.recht h2 { font-size: 17px; margin: 28px 0 4px; }
+.recht p, .recht li { font-size: 16px; }
+.recht p + p { margin-top: 8px; }
+.recht ul { padding-left: 20px; }
+
+footer { display: flex; justify-content: center; gap: 32px; padding: 20px; font-size: 15px; }
